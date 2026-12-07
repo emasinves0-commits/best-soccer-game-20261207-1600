@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LANELOCK — Every flank you milk teaches them to strangle it</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <h1>LANELOCK</h1>
+    <p class="tagline">Every flank you milk teaches them to strangle it: each raid builds momentum <em>and</em> the read that kills it — 12 matchdays, 3 lanes, 18 named players, 4 rival clubs, $6,000 promotion.</p>
+  </div>
+  <div id="club-line" class="club-line">CLUB $4,200</div>
+</header>
+
+<main>
+  <section class="left-col">
+    <div class="scoreboard">
+      <div class="score-main">
+        <span id="score-line">HAR 0 — 0 THO</span>
+        <span id="clock-line" class="clock">0' / 90'</span>
+      </div>
+      <div class="score-stats">
+        <div class="stat"><span>MOMENTUM</span><span class="bar wide"><span id="momentum-bar" class="fill" style="background:#facc15"></span></span><span id="momentum-val">34%</span></div>
+        <div class="stat"><span>URGENCY</span><span class="bar wide"><span id="urgency-bar" class="fill" style="background:#f87171"></span></span><span id="urgency-val">20%</span></div>
+        <div class="stat" id="crowd-line">CROWD 3,900 · GATE $3,198</div>
+        <div class="stat" id="shots-line">SHOTS 0-0 · PASSES 0-0 · LANE GOALS L0 C0 R0</div>
+      </div>
+    </div>
+
+    <div class="pitch-wrap">
+      <canvas id="pitch" width="920" height="500"></canvas>
+      <div id="title-card">
+        <h2>LANELOCK</h2>
+        <p>You are <strong>Harrier Town</strong>. Attack down a lane and it works — until the other bench reads it, doubles up, and the space strangles itself. The winning skill is abandoning the lane that is working <em>before</em> it stops working.</p>
+        <p class="controls"><strong>WASD / arrows</strong> move &nbsp; <strong>X</strong> pass (it travels) &nbsp; <strong>SPACE</strong> shoot (power rises — release before the red) &nbsp; <strong>SHIFT</strong> sprint, stamina drains<br><strong>C</strong> switch defender &nbsp; <strong>1·2·3</strong> tempo PATIENT / BALANCED / PRESS &nbsp; <strong>click a pitch third</strong> to call a lane</p>
+        <p class="fineprint">12 matchdays · 3 lanes · 18 named players · 4 rival clubs · promotion pays $6,000 · relegation fines $2,400.<br>Legs carry across weeks: milk one flank and someone's hamstring goes by matchday 6.</p>
+        <button id="kickoff-btn">KICK OFF THE SEASON</button>
+        <p class="fineprint">Demo running behind this card — press any key in a match to take control.</p>
+      </div>
+    </div>
+
+    <div id="banner" class="banner ok">ROTATE LANES</div>
+    <p id="commentary">Demo running — press any key or click a lane to take control.</p>
+
+    <div class="tempo-row">
+      <span class="tempo-label">TEMPO</span>
+      <button class="tempo-btn" data-tempo="1">1 PATIENT — cools the read</button>
+      <button class="tempo-btn selected" data-tempo="2">2 BALANCED</button>
+      <button class="tempo-btn" data-tempo="3">3 PRESS — teaches faster, pays in heat</button>
+      <button id="next-btn" style="display:none">NEXT MATCHDAY →</button>
+      <button id="restart-btn" style="display:none">NEW SEASON</button>
+    </div>
+    <p class="formula">PROFIT = SPACE·0.5 + SKILL·0.3 + LEGS·0.2 + MOMENTUM·0.15 − READ·0.35 · a raid adds READ to its lane; idle lanes cool every possession</p>
+
+    <div class="panel table-panel">
+      <h3>SEASON TABLE — PROMOTION LINE PAYS $6,000 · RELEGATION FINES $2,400</h3>
+      <p id="table-head" class="table-head">MATCHDAY 1/12</p>
+      <div id="table"></div>
+    </div>
+  </section>
+
+  <aside class="right-col">
+    <div class="panel">
+      <h3>THE THREE LANES — PROFIT vs READ</h3>
+      <div id="lanes"></div>
+    </div>
+    <div class="panel">
+      <h3>HARRIER LEGS — 18 NAMED PLAYERS</h3>
+      <div id="squad"></div>
+    </div>
+  </aside>
+</main>
+
+<script src="game.js"></script>
+</body>
+</html>
